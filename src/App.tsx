@@ -1,8 +1,10 @@
+import wandigaLogo from "./assets/logos/logo_wandiga-dark.svg";
+
 function App() {
   return (
     <>
       <div className="flex h-svh flex-col items-center justify-center">
-        <img src="src\assets\logos\logo_wandiga-dark.svg" alt="Andrew Wandiga logo" className="mb-6 h-10" />
+        <img src={wandigaLogo} alt="Andrew Wandiga logo" className="mb-6 h-10" />
         <p className="mb-7 text-lg font-semibold text-slate-600">
           <span className="mr-1 rounded bg-[#FF4A01] px-2 pb-1 text-center text-lg font-semibold text-white">wandiga.com</span>
           is coming soon
